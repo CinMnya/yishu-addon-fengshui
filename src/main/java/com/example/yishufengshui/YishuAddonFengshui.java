@@ -59,7 +59,7 @@ public final class YishuAddonFengshui implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        LOGGER.info("[YishuAddonFengshui] 风水与内容扩展示例加载中……");
+        LOGGER.info("[YishuAddonFengshui] 易枢·文昌 加载中……");
 
         // 方块与物品先注册，镇物要引用铜镜方块
         FengshuiContent.init();

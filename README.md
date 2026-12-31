@@ -1,7 +1,7 @@
-# 易枢风水与内容扩展示例（Yishu Addon Fengshui）
+# 易枢·文昌
 
-这是**易枢（Yishu）**的第二个示例附属模组，和第一个示例（`yishu-addon-example`）
-互补：第一个演示门派、神煞与自定义方块，这个演示剩下的六张注册表和另外三个事件钩子。
+易枢（Yishu）的附属模组，基于易枢的公共 API 扩展风水与文房内容：镇物、阵法、
+黄历宜忌、梦境、面相、遗迹，以及三个事件钩子。
 
 > 易枢本体仓库：<https://github.com/CinMnya/mcyishu>
 
@@ -23,7 +23,7 @@
 ## 一、目录结构
 
 ```
-yishu-addon-fengshui/
+yishu-wenchang/
 ├── build.gradle                  # 依赖易枢本体 1.2.0 + fabric-api + fabric-loader
 ├── settings.gradle
 ├── gradle.properties             # 版本号必须与易枢本体一致
@@ -68,7 +68,7 @@ yishu-addon-fengshui/
 gradle build
 ```
 
-产物在 `build/libs/yishu-addon-fengshui-1.0.0+26.2.jar`。
+产物在 `build/libs/yishu-wenchang-1.0.0+26.2.jar`。
 
 把易枢本体的 jar 和这个 jar 一起放进 mods 目录即可。
 
@@ -78,7 +78,7 @@ gradle build
 
 进游戏后：
 
-- 创造模式物品栏里应出现「易枢·风水示例」标签，含「化煞铜镜」「文昌阵盘」；
+- 创造模式物品栏里应出现「易枢·文昌」标签，含「化煞铜镜」「文昌阵盘」；
 - 输入 `/yishu oracle qizheng` → 七政四余的解读末尾多出一行「〔问书斋〕……」；
 - 打开黄历（`/yishu almanac` 或每日播报）→ 可能抽到「宜 读书习字」或「忌 读书习字」；
 - 放置「化煞铜镜」→ 聊天栏提示「化煞铜镜已立，方圆 8 格凶地渐化」，在它 8 格内看风水评级会被抬一档；
@@ -90,11 +90,11 @@ gradle build
 
 关于遗迹：`RUIN` 注册后进入 `Ruins.sites()` 的坐标推算与 `Ruins.nearest()` 的最近匹配，
 祭坛核心交互会按最近一座判定；`/yishu ruins` 列表目前是本体硬编码的九座，不会列出
-附属注册的遗迹，也不会为它生成结构。示例里的「曲水亭」是规则层的演示，不附带世界生成模板。
+附属注册的遗迹，也不会为它生成结构。这里的「曲水亭」只落在规则层，不附带世界生成模板。
 
 ---
 
-## 五、怎么改成你自己的附属模组
+## 五、怎么基于它改自己的附属模组
 
 1. 改 `gradle.properties` 里的 `mod_id / mod_version / maven_group / archives_base_name`；
 2. 改 `fabric.mod.json` 里的 `id / name / description / authors`；

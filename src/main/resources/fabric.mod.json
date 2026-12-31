@@ -2,10 +2,11 @@
   "schemaVersion": 1,
   "id": "yishufengshui",
   "version": "${version}",
-  "name": "易枢风水与内容扩展示例",
-  "description": "演示如何基于易枢（Yishu）的公共 API 扩展内容：镇物、阵法、黄历宜忌、梦境、面相、遗迹，以及三个事件钩子。",
-  "authors": [ "示例" ],
+  "name": "易枢·文昌",
+  "description": "化煞铜镜、文昌阵盘，附宜忌、梦境、面相与曲水亭遗迹。",
+  "authors": [ "辰辰" ],
   "license": "MIT",
+  "icon": "assets/yishufengshui/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [ "com.example.yishufengshui.YishuAddonFengshui" ]
