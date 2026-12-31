@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "yishufengshui",
+  "version": "${version}",
+  "name": "易枢风水与内容扩展示例",
+  "description": "演示如何基于易枢（Yishu）的公共 API 扩展内容：镇物、阵法、黄历宜忌、梦境、面相、遗迹，以及三个事件钩子。",
+  "authors": [ "示例" ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.example.yishufengshui.YishuAddonFengshui" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_dependency}",
+    "java": "${java_dependency}",
+    "yishu": ">=1.2.0-beta.1"
+  }
+}
