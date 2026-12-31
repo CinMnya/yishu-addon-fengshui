@@ -24,7 +24,7 @@
 
 ```
 yishu-addon-fengshui/
-├── build.gradle                  # 依赖易枢本体 1.2.0-beta.1 + fabric-api + fabric-loader
+├── build.gradle                  # 依赖易枢本体 1.2.0 + fabric-api + fabric-loader
 ├── settings.gradle
 ├── gradle.properties             # 版本号必须与易枢本体一致
 └── src/main/
@@ -55,7 +55,7 @@ yishu-addon-fengshui/
    gradle publishToMavenLocal
    ```
 
-   这会把 `com.chenchen.yishu:yishu:1.2.0-beta.1+26.2` 装进 `~/.m2/repository`。
+   这会把 `com.chenchen.yishu:yishu:1.2.0+26.2` 装进 `~/.m2/repository`。
 
 2. **版本号对齐**：本工程 `gradle.properties` 里的 `minecraft_version / loader_version /
    fabric_version / loom_version` 必须与易枢本体完全一致（MC 26.2 未混淆线 + Java 25）。
